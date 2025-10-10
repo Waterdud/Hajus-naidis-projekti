@@ -1,10 +1,25 @@
 {
-  "name": "Hajusprojekt",
+  "name": "hajusprojekt",
   "version": "1.0.0",
-  "description": "",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "private": true
+  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Waterdud/Hajus-naidis-projekti.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Waterdud/Hajus-naidis-projekti/issues"
+  },
+  "homepage": "https://github.com/Waterdud/Hajus-naidis-projekti#readme",
+  "description": "",
+  "dependencies": {
+    "express": "^5.1.0",
+    "swagger-ui-express": "^5.0.1"
+  }
 }
